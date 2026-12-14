@@ -1044,6 +1044,22 @@
   ],
   "reviews": [
     {
+      "mapId": "map-dea38ec9-b3e8-4ba4-8286-6b61f883c376",
+      "reviewerName": "匿名",
+      "anonymous": true,
+      "ratings": {
+        "entertainment": 5,
+        "aesthetics": 5,
+        "guidance": 5,
+        "difficulty": 5,
+        "overall": 5
+      },
+      "comment": "图很好喵，本猫玩的很开心，作者亲自带着我通关，期待新图喵。",
+      "id": "review-814cb493-fe2d-4cd9-ba1c-b74765be0692",
+      "submittedAt": "2026-12-14T14:32:57.833Z",
+      "updatedAt": "2026-12-14T14:32:57.833Z"
+    },
+    {
       "mapId": "map-b00bc389-e885-4d57-8950-c811527973f7",
       "reviewerName": "ZXCVSKa",
       "anonymous": false,
@@ -4208,6 +4224,14 @@
   "events": [
     {
       "kind": "review-create",
+      "subjectId": "review-814cb493-fe2d-4cd9-ba1c-b74765be0692",
+      "title": "匿名",
+      "detail": "map-dea38ec9-b3e8-4ba4-8286-6b61f883c376",
+      "id": "event-c7d9f817-f03d-4779-ac5e-98e68d4406e1",
+      "timestamp": "2026-12-14T14:32:57.833Z"
+    },
+    {
+      "kind": "review-create",
       "subjectId": "review-99b4dfea-d27f-4976-94e4-351c4b118b0d",
       "title": "ZXCVSKa",
       "detail": "map-b00bc389-e885-4d57-8950-c811527973f7",
@@ -7036,7 +7060,7 @@
       "timestamp": "2026-05-31T09:42:56.101Z"
     }
   ],
-  "updatedAt": "2026-12-13T14:46:34.777Z",
+  "updatedAt": "2026-12-14T14:32:57.833Z",
   "mapTypes": [
     "PVE",
     "推塔",
