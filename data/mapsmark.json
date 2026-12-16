@@ -1044,6 +1044,22 @@
   ],
   "reviews": [
     {
+      "mapId": "map-36c10cf9-02df-4bb5-b445-150e1c113380",
+      "reviewerName": "轮椅侦探宅宅👁",
+      "anonymous": false,
+      "ratings": {
+        "entertainment": 3,
+        "aesthetics": 3.5,
+        "guidance": 5,
+        "difficulty": 1.5,
+        "overall": 4.5
+      },
+      "comment": "量大管饱，填补了休闲跑酷的空白喵，Minecraft精神永远不倒喵",
+      "id": "review-9af11eb9-8cce-4b0b-b6cc-ba66573b54cb",
+      "submittedAt": "2026-12-16T11:05:57.359Z",
+      "updatedAt": "2026-12-16T11:05:57.359Z"
+    },
+    {
       "mapId": "map-dea38ec9-b3e8-4ba4-8286-6b61f883c376",
       "reviewerName": "匿名",
       "anonymous": true,
@@ -4224,6 +4240,14 @@
   "events": [
     {
       "kind": "review-create",
+      "subjectId": "review-9af11eb9-8cce-4b0b-b6cc-ba66573b54cb",
+      "title": "轮椅侦探宅宅👁",
+      "detail": "map-36c10cf9-02df-4bb5-b445-150e1c113380",
+      "id": "event-59a16560-725b-43ca-9fe9-cdfb0057c448",
+      "timestamp": "2026-12-16T11:05:57.359Z"
+    },
+    {
+      "kind": "review-create",
       "subjectId": "review-814cb493-fe2d-4cd9-ba1c-b74765be0692",
       "title": "匿名",
       "detail": "map-dea38ec9-b3e8-4ba4-8286-6b61f883c376",
@@ -7060,7 +7084,7 @@
       "timestamp": "2026-05-31T09:42:56.101Z"
     }
   ],
-  "updatedAt": "2026-12-14T14:32:57.833Z",
+  "updatedAt": "2026-12-16T11:05:57.359Z",
   "mapTypes": [
     "PVE",
     "推塔",
