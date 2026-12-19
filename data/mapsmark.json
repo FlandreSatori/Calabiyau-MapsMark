@@ -1,6 +1,20 @@
 {
   "maps": [
     {
+      "coverImage": "/assets/images/1797648140008-FCE06A46E0D50F88E903F0142B1746A7.png",
+      "previewImage": "",
+      "code": "2rl1jz",
+      "type": "解密",
+      "name": "恶魔学者行迹录解密（看简介）",
+      "author": "456",
+      "mappedAt": "2016-12-18",
+      "introduction": "你是久负盛名的恶魔学者，你阅读了所有书籍，却发现困惑越来越多，于是你走出书房，带上纸笔，你将记录下关于神明的真相。\n如果可能，最好还是清醒着记录。\n1.根据关卡序号旁边的提示寻找世界当中的对应的物品开启下一关\n2.部分机关无法目视之，需要弦化贴住物品才能开启，若有迷茫可适当探索世界\n3.地狱关卡为教程关，为提示玩法，譬如寻心，意为寻找心脏\n4.铃为高空悬挂之物，雪为天空漂浮之物，此关解法需立于雪上，视铃而过，若解法正确会有明显的重叠包裹之物\n5.若已进入山洞，不妨多留意前人所撰之书\n6.第九关可自由探索，部分建筑物内会有箭头指示下一关的方位\n7.若想挽回一切，谨记自己的初心和起点",
+      "estimatedMinutes": 120,
+      "id": "map-e3a1e251-f7e4-454c-8ad0-72fd93bec059",
+      "submittedAt": "2026-12-19T02:44:07.935Z",
+      "updatedAt": "2026-12-19T02:44:07.935Z"
+    },
+    {
       "coverImage": "/assets/images/1797084660616-f364d05e-d0c5-447b-9908-fcbc00e8abee.png",
       "previewImage": "",
       "code": "9WYHC4",
@@ -4239,6 +4253,14 @@
   ],
   "events": [
     {
+      "kind": "map-create",
+      "subjectId": "map-e3a1e251-f7e4-454c-8ad0-72fd93bec059",
+      "title": "恶魔学者行迹录解密（看简介）",
+      "detail": "2rl1jz",
+      "id": "event-65caa18b-4764-4f16-bac8-ba537b6bc2ad",
+      "timestamp": "2026-12-19T02:44:07.935Z"
+    },
+    {
       "kind": "review-create",
       "subjectId": "review-9af11eb9-8cce-4b0b-b6cc-ba66573b54cb",
       "title": "轮椅侦探宅宅👁",
@@ -7084,7 +7106,7 @@
       "timestamp": "2026-05-31T09:42:56.101Z"
     }
   ],
-  "updatedAt": "2026-12-16T11:05:57.359Z",
+  "updatedAt": "2026-12-19T02:44:07.935Z",
   "mapTypes": [
     "PVE",
     "推塔",
