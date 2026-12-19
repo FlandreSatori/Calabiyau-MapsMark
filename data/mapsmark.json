@@ -1058,6 +1058,22 @@
   ],
   "reviews": [
     {
+      "mapId": "map-e3a1e251-f7e4-454c-8ad0-72fd93bec059",
+      "reviewerName": "匿名",
+      "anonymous": true,
+      "ratings": {
+        "entertainment": 5,
+        "aesthetics": 5,
+        "guidance": 4.5,
+        "difficulty": 4,
+        "overall": 5
+      },
+      "comment": "巫女躲猫猫爆改的解密图，关卡提示隐晦但很详尽，欢迎各位猫娘游玩喵",
+      "id": "review-ad9e9747-a85f-4303-b890-bbf2105ae954",
+      "submittedAt": "2026-12-19T02:47:31.054Z",
+      "updatedAt": "2026-12-19T02:47:31.054Z"
+    },
+    {
       "mapId": "map-36c10cf9-02df-4bb5-b445-150e1c113380",
       "reviewerName": "轮椅侦探宅宅👁",
       "anonymous": false,
@@ -4253,6 +4269,14 @@
   ],
   "events": [
     {
+      "kind": "review-create",
+      "subjectId": "review-ad9e9747-a85f-4303-b890-bbf2105ae954",
+      "title": "匿名",
+      "detail": "map-e3a1e251-f7e4-454c-8ad0-72fd93bec059",
+      "id": "event-eb294d65-43de-410e-976b-0e68490bc0a4",
+      "timestamp": "2026-12-19T02:47:31.054Z"
+    },
+    {
       "kind": "map-create",
       "subjectId": "map-e3a1e251-f7e4-454c-8ad0-72fd93bec059",
       "title": "恶魔学者行迹录解密（看简介）",
@@ -7106,7 +7130,7 @@
       "timestamp": "2026-05-31T09:42:56.101Z"
     }
   ],
-  "updatedAt": "2026-12-19T02:44:07.935Z",
+  "updatedAt": "2026-12-19T02:47:31.055Z",
   "mapTypes": [
     "PVE",
     "推塔",
