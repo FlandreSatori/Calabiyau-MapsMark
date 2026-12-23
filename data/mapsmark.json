@@ -1064,6 +1064,22 @@
       "ratings": {
         "entertainment": 5,
         "aesthetics": 5,
+        "guidance": 5,
+        "difficulty": 5,
+        "overall": 5
+      },
+      "comment": "",
+      "id": "review-75b5f04b-cb7d-4867-bf42-5c4af6ff7ce1",
+      "submittedAt": "2026-12-23T17:32:08.128Z",
+      "updatedAt": "2026-12-23T17:32:08.128Z"
+    },
+    {
+      "mapId": "map-e3a1e251-f7e4-454c-8ad0-72fd93bec059",
+      "reviewerName": "匿名",
+      "anonymous": true,
+      "ratings": {
+        "entertainment": 5,
+        "aesthetics": 5,
         "guidance": 4.5,
         "difficulty": 4,
         "overall": 5
@@ -4270,6 +4286,14 @@
   "events": [
     {
       "kind": "review-create",
+      "subjectId": "review-75b5f04b-cb7d-4867-bf42-5c4af6ff7ce1",
+      "title": "匿名",
+      "detail": "map-e3a1e251-f7e4-454c-8ad0-72fd93bec059",
+      "id": "event-7084dba3-b443-49f1-807f-e705e2c79c85",
+      "timestamp": "2026-12-23T17:32:08.128Z"
+    },
+    {
+      "kind": "review-create",
       "subjectId": "review-ad9e9747-a85f-4303-b890-bbf2105ae954",
       "title": "匿名",
       "detail": "map-e3a1e251-f7e4-454c-8ad0-72fd93bec059",
@@ -7130,7 +7154,7 @@
       "timestamp": "2026-05-31T09:42:56.101Z"
     }
   ],
-  "updatedAt": "2026-12-19T02:47:31.055Z",
+  "updatedAt": "2026-12-23T17:32:08.128Z",
   "mapTypes": [
     "PVE",
     "推塔",
