@@ -1058,6 +1058,22 @@
   ],
   "reviews": [
     {
+      "mapId": "map-2fc6a6a5-7c40-44ad-97e6-3e5b37bd5294",
+      "reviewerName": "轮椅侦探宅宅👁",
+      "anonymous": false,
+      "ratings": {
+        "entertainment": 0,
+        "aesthetics": 0,
+        "guidance": 0,
+        "difficulty": 0,
+        "overall": 0
+      },
+      "comment": "为什么还不把完整版端上来，残念",
+      "id": "review-ead2be41-765b-4cff-90c1-5b48c419349e",
+      "submittedAt": "2026-12-25T16:14:22.284Z",
+      "updatedAt": "2026-12-25T16:14:22.284Z"
+    },
+    {
       "mapId": "map-e3a1e251-f7e4-454c-8ad0-72fd93bec059",
       "reviewerName": "匿名",
       "anonymous": true,
@@ -4286,6 +4302,14 @@
   "events": [
     {
       "kind": "review-create",
+      "subjectId": "review-ead2be41-765b-4cff-90c1-5b48c419349e",
+      "title": "轮椅侦探宅宅👁",
+      "detail": "map-2fc6a6a5-7c40-44ad-97e6-3e5b37bd5294",
+      "id": "event-7aead9c0-e365-4271-97b7-5bf1199cc6de",
+      "timestamp": "2026-12-25T16:14:22.284Z"
+    },
+    {
+      "kind": "review-create",
       "subjectId": "review-75b5f04b-cb7d-4867-bf42-5c4af6ff7ce1",
       "title": "匿名",
       "detail": "map-e3a1e251-f7e4-454c-8ad0-72fd93bec059",
@@ -7154,7 +7178,7 @@
       "timestamp": "2026-05-31T09:42:56.101Z"
     }
   ],
-  "updatedAt": "2026-12-23T17:32:08.128Z",
+  "updatedAt": "2026-12-25T16:14:22.284Z",
   "mapTypes": [
     "PVE",
     "推塔",
