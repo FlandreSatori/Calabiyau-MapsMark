@@ -1058,6 +1058,22 @@
   ],
   "reviews": [
     {
+      "mapId": "map-b00bc389-e885-4d57-8950-c811527973f7",
+      "reviewerName": "AlanEwing",
+      "anonymous": false,
+      "ratings": {
+        "entertainment": 5,
+        "aesthetics": 3,
+        "guidance": 2,
+        "difficulty": 3,
+        "overall": 4
+      },
+      "comment": "非常抱歉新的代码为4i9lm3\n我个人觉得PVP的改动和趣味性非常好，目前为止进攻和防守的胜率也在五五开左右徘徊了\n\n但是该玩法有两个缺陷是无法避免的：\n1.该模式做出了巨大改动，几乎是个全新玩法，房间详情写的东西太多，老玩家对于改动了如指掌，而对新人非常模式，所以可能出现体验不好，有坐牢的感觉。\n2.地图有十几处地道，但缺乏明显的指向引导，并且对于角色之间的配合，战术上面的考量也非常多，通常需要以老带旧，需要大量时间的磨砺和探索，这就导致对于没老玩家带的新手来说有非常大的耐心考验。",
+      "id": "review-95051e33-a6ee-4d8e-82ec-0ee554aa0377",
+      "submittedAt": "2026-12-30T15:30:09.756Z",
+      "updatedAt": "2026-12-30T15:30:09.756Z"
+    },
+    {
       "mapId": "map-2fc6a6a5-7c40-44ad-97e6-3e5b37bd5294",
       "reviewerName": "轮椅侦探宅宅👁",
       "anonymous": false,
@@ -4302,6 +4318,14 @@
   "events": [
     {
       "kind": "review-create",
+      "subjectId": "review-95051e33-a6ee-4d8e-82ec-0ee554aa0377",
+      "title": "AlanEwing",
+      "detail": "map-b00bc389-e885-4d57-8950-c811527973f7",
+      "id": "event-38e970fb-171f-469c-98ce-1714d98be7d2",
+      "timestamp": "2026-12-30T15:30:09.756Z"
+    },
+    {
+      "kind": "review-create",
       "subjectId": "review-ead2be41-765b-4cff-90c1-5b48c419349e",
       "title": "轮椅侦探宅宅👁",
       "detail": "map-2fc6a6a5-7c40-44ad-97e6-3e5b37bd5294",
@@ -7178,7 +7202,7 @@
       "timestamp": "2026-05-31T09:42:56.101Z"
     }
   ],
-  "updatedAt": "2026-12-25T16:14:22.284Z",
+  "updatedAt": "2026-12-30T15:30:09.756Z",
   "mapTypes": [
     "PVE",
     "推塔",
