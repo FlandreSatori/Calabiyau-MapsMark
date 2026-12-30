@@ -1059,6 +1059,22 @@
   "reviews": [
     {
       "mapId": "map-b00bc389-e885-4d57-8950-c811527973f7",
+      "reviewerName": "匿名",
+      "anonymous": true,
+      "ratings": {
+        "entertainment": -1,
+        "aesthetics": -5,
+        "guidance": -5,
+        "difficulty": 5,
+        "overall": -5
+      },
+      "comment": "作者不给艹喵<(｀^´)>",
+      "id": "review-28e6eaa4-5c1f-441a-91b5-77f63efa37f3",
+      "submittedAt": "2026-12-30T15:53:45.729Z",
+      "updatedAt": "2026-12-30T15:53:45.729Z"
+    },
+    {
+      "mapId": "map-b00bc389-e885-4d57-8950-c811527973f7",
       "reviewerName": "AlanEwing",
       "anonymous": false,
       "ratings": {
@@ -4317,6 +4333,14 @@
   ],
   "events": [
     {
+      "kind": "review-create",
+      "subjectId": "review-28e6eaa4-5c1f-441a-91b5-77f63efa37f3",
+      "title": "匿名",
+      "detail": "map-b00bc389-e885-4d57-8950-c811527973f7",
+      "id": "event-a5b47b5a-c6c7-4647-97af-f6f86c959094",
+      "timestamp": "2026-12-30T15:53:45.729Z"
+    },
+    {
       "kind": "request-approve",
       "subjectId": "map-b00bc389-e885-4d57-8950-c811527973f7",
       "title": "通过了 AlanEwing 的地图修改请求",
@@ -7226,7 +7250,7 @@
       "timestamp": "2026-05-31T09:42:56.101Z"
     }
   ],
-  "updatedAt": "2026-12-30T15:52:35.589Z",
+  "updatedAt": "2026-12-30T15:53:45.729Z",
   "mapTypes": [
     "PVE",
     "推塔",
