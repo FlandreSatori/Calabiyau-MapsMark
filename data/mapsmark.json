@@ -4317,6 +4317,14 @@
   ],
   "events": [
     {
+      "kind": "request-create",
+      "subjectId": "map-b00bc389-e885-4d57-8950-c811527973f7",
+      "title": "AlanEwing 提交了地图修改请求：山头攻防战V6（原作者欧泊马戏团）",
+      "detail": "request-8150a74a-903e-45e7-b088-7344b1057187",
+      "id": "event-a99ca422-a586-46a4-8490-4ce657c12c58",
+      "timestamp": "2026-12-30T15:50:15.650Z"
+    },
+    {
       "kind": "review-create",
       "subjectId": "review-95051e33-a6ee-4d8e-82ec-0ee554aa0377",
       "title": "AlanEwing",
@@ -7202,13 +7210,26 @@
       "timestamp": "2026-05-31T09:42:56.101Z"
     }
   ],
-  "updatedAt": "2026-12-30T15:30:09.756Z",
+  "updatedAt": "2026-12-30T15:50:15.650Z",
   "mapTypes": [
     "PVE",
     "推塔",
     "PVP"
   ],
   "changeRequests": [
+    {
+      "id": "request-8150a74a-903e-45e7-b088-7344b1057187",
+      "kind": "map-edit",
+      "targetId": "map-b00bc389-e885-4d57-8950-c811527973f7",
+      "proposerName": "AlanEwing",
+      "reason": "修改地图代码喵",
+      "patch": {
+        "code": "4i9lm3",
+        "estimatedMinutes": 40
+      },
+      "status": "pending",
+      "submittedAt": "2026-12-30T15:50:15.650Z"
+    },
     {
       "id": "request-d0dcfac9-9b90-4446-ab3e-340f56668ed2",
       "kind": "review-delete",
