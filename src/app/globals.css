@@ -778,18 +778,19 @@ img {
 .review-anonymous-toggle {
     display: inline-flex;
     align-items: center;
-    gap: 10px;
-    font-size: 0.98rem;
+    gap: 6px;
+    font-size: 0.8rem;
     color: var(--text);
     user-select: none;
+    cursor: pointer;
 }
 
 .review-anonymous-checkbox {
-    width: 22px;
-    height: 22px;
+    width: 15px;
+    height: 15px;
+    margin: 0;
     accent-color: var(--accent);
-    transform: scale(1.15);
-    transform-origin: center;
+    cursor: pointer;
 }
 
 .file-chip {
@@ -1320,7 +1321,14 @@ img {
     position: sticky;
     top: var(--review-sticky-top);
     z-index: 40;
-    background: var(--panel-strong);
+    background: #131b2f;
+}
+
+.review-form-layout .review-shell,
+.review-form-layout .review-shell.panel {
+    background: linear-gradient(180deg, rgba(139, 220, 255, 0.035), transparent 120px), #131b2f;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
 }
 
 .review-board {
@@ -1577,30 +1585,54 @@ img {
 }
 
 .review-dimension-guide {
-    margin-top: 8px;
-    font-size: 13px;
-    color: rgba(255, 255, 255, 0.55);
+    margin-top: 6px;
+    padding: 10px 14px;
+    border: 1px solid rgba(139, 220, 255, 0.16);
+    border-radius: 12px;
+    background: rgba(8, 14, 26, 0.55);
+    font-size: 14px;
+    line-height: 1.65;
+    color: rgba(236, 243, 255, 0.9);
+    display: grid;
 }
 
 .review-guide-toggle {
     justify-self: start;
     width: fit-content;
+    padding: 4px 12px;
+    font-size: 0.78rem;
+    border-radius: 8px;
 }
 
 .review-dimension-guide-row {
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
-    gap: 20px;
-    margin-top: 8px;
+    gap: 16px;
+    padding: 7px 0;
+    border-top: 1px dashed rgba(139, 220, 255, 0.1);
+}
+
+.review-dimension-guide-row:first-child {
+    border-top: none;
+}
+
+.review-dimension-guide-row strong {
+    color: var(--accent);
+    font-weight: 700;
+}
+
+.review-dimension-guide-negative,
+.review-dimension-guide-negative strong {
+    color: #ffb1bb;
 }
 
 .review-dimension-guide-scale {
     flex-shrink: 0;
-    min-width: 160px;
+    min-width: 168px;
     text-align: right;
-    font-size: 12px;
-    color: rgba(255, 255, 255, 0.35);
+    font-size: 13px;
+    color: rgba(179, 228, 255, 0.92);
     white-space: nowrap;
 }
 
@@ -2473,23 +2505,26 @@ img {
 
     .review-dimension-guide {
         margin-top: 6px;
-        font-size: 12px;
+        padding: 8px 10px;
+        font-size: 13px;
     }
 
     .review-dimension-guide-row {
-        gap: 10px;
-        margin-top: 6px;
+        flex-direction: column;
+        gap: 2px;
+        padding: 6px 0;
     }
 
     .review-dimension-guide-scale {
-        min-width: 132px;
+        min-width: 0;
+        text-align: left;
         font-size: 11px;
     }
 
     .review-guide-toggle,
     .review-radar-collapse-toggle {
-        padding: 7px 10px;
-        font-size: 0.8rem;
+        padding: 4px 10px;
+        font-size: 0.74rem;
     }
 
     .review-radar-body {

@@ -437,7 +437,7 @@ export function ReviewForm({ maps, onSuccess, notify }: ReviewFormProps) {
     const [cooldownUntilByMap, setCooldownUntilByMap] = useState<Record<string, number>>({});
     const [now, setNow] = useState(() => Date.now());
     const [isPortraitPhone, setIsPortraitPhone] = useState(false);
-    const [isGuideCollapsed, setIsGuideCollapsed] = useState(true);
+    const [isGuideCollapsed, setIsGuideCollapsed] = useState(false);
     const router = useRouter();
     const [drafts, setDrafts] = useState<Record<string, ReviewDraft>>(() =>
         Object.fromEntries(maps.map((map) => [map.id, createReviewDraft()]))
@@ -608,7 +608,7 @@ export function ReviewForm({ maps, onSuccess, notify }: ReviewFormProps) {
                                     <strong>趣味性：</strong>
                                     是否有趣，是否值得二刷/带人，设计的谜题是否有创造性，是否环环相扣引人入胜，关卡节奏安排是否合理
                                 </span>
-                                <span className="review-dimension-guide-scale">无聊 0 ~　+5 流连忘返</span>
+                                <span className="review-dimension-guide-scale">无聊 0 ~ +5 流连忘返</span>
                             </div>
 
                             <div className="review-dimension-guide-row">
@@ -616,7 +616,7 @@ export function ReviewForm({ maps, onSuccess, notify }: ReviewFormProps) {
                                     <strong>美观性：</strong>
                                     场景是否自洽和谐，是否赏心悦目，是否有完整的世界观和气氛构建
                                 </span>
-                                <span className="review-dimension-guide-scale">简陋 0 ~　+5 叹为观止</span>
+                                <span className="review-dimension-guide-scale">简陋 0 ~ +5 叹为观止</span>
                             </div>
 
                             <div className="review-dimension-guide-row">
@@ -624,7 +624,7 @@ export function ReviewForm({ maps, onSuccess, notify }: ReviewFormProps) {
                                     <strong>引导性：</strong>
                                     游玩的时候是否感觉到迷茫，不知道干什么，卡关但不是因为被难住
                                 </span>
-                                <span className="review-dimension-guide-scale">动线混沌 0 ~　+5 动线清晰</span>
+                                <span className="review-dimension-guide-scale">动线混沌 0 ~ +5 动线清晰</span>
                             </div>
 
                             <div className="review-dimension-guide-row">
@@ -632,9 +632,9 @@ export function ReviewForm({ maps, onSuccess, notify }: ReviewFormProps) {
                                     <strong>难易度：</strong>
                                     相较之下，需要思考/花费的时间多少，需要的知识储备多少
                                 </span>
-                                <span className="review-dimension-guide-scale">简单 0 ~　+5 极难&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+                                <span className="review-dimension-guide-scale">简单 0 ~ +5 极难</span>
                             </div>
-                            <div className="review-dimension-guide-row">
+                            <div className="review-dimension-guide-row review-dimension-guide-negative">
                                 <span>
                                     <strong>负分：</strong>
                                     表示该维度不及格，存在严重问题，或令人不适
