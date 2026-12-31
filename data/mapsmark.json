@@ -4365,6 +4365,14 @@
   ],
   "events": [
     {
+      "kind": "request-create",
+      "subjectId": "review-28e6eaa4-5c1f-441a-91b5-77f63efa37f3",
+      "title": "AlanEwing 提交了评价删除请求：评价 匿名",
+      "detail": "request-ecce27c3-84cd-45b4-ad4b-2bfbaa317bc6",
+      "id": "event-c667d336-0143-4843-b2ef-46d6d0fd399f",
+      "timestamp": "2026-12-31T04:56:35.137Z"
+    },
+    {
       "kind": "review-create",
       "subjectId": "review-415fd04c-823e-489f-9114-a8b2765f5e0a",
       "title": "匿名",
@@ -7298,13 +7306,22 @@
       "timestamp": "2026-05-31T09:42:56.101Z"
     }
   ],
-  "updatedAt": "2026-12-30T16:26:54.705Z",
+  "updatedAt": "2026-12-31T04:56:35.137Z",
   "mapTypes": [
     "PVE",
     "推塔",
     "PVP"
   ],
   "changeRequests": [
+    {
+      "id": "request-ecce27c3-84cd-45b4-ad4b-2bfbaa317bc6",
+      "kind": "review-delete",
+      "targetId": "review-28e6eaa4-5c1f-441a-91b5-77f63efa37f3",
+      "proposerName": "AlanEwing",
+      "reason": "这TMD是啥啊？",
+      "status": "pending",
+      "submittedAt": "2026-12-31T04:56:35.137Z"
+    },
     {
       "id": "request-8150a74a-903e-45e7-b088-7344b1057187",
       "kind": "map-edit",
