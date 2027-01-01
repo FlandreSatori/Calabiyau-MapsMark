@@ -4380,6 +4380,14 @@
   ],
   "events": [
     {
+      "kind": "request-reject",
+      "subjectId": "review-415fd04c-823e-489f-9114-a8b2765f5e0a",
+      "title": "拒绝了 AlanEwing 的评价删除请求",
+      "detail": "request-6c2f0ada-cd58-4bb9-979c-4a2352a45fcc",
+      "id": "event-cba25f32-95cd-4ab5-9a30-1b1a89248285",
+      "timestamp": "2027-01-01T15:31:43.612Z"
+    },
+    {
       "kind": "request-approve",
       "subjectId": "review-28e6eaa4-5c1f-441a-91b5-77f63efa37f3",
       "title": "通过了 AlanEwing 的评价删除请求",
@@ -7353,7 +7361,7 @@
       "timestamp": "2026-05-31T09:42:56.101Z"
     }
   ],
-  "updatedAt": "2027-01-01T15:29:37.306Z",
+  "updatedAt": "2027-01-01T15:31:43.612Z",
   "mapTypes": [
     "PVE",
     "推塔",
@@ -7366,8 +7374,10 @@
       "targetId": "review-415fd04c-823e-489f-9114-a8b2765f5e0a",
       "proposerName": "AlanEwing",
       "reason": "这有认真评价吗，我知道你是谁，全写2.5的人",
-      "status": "pending",
-      "submittedAt": "2026-12-31T04:57:42.530Z"
+      "status": "rejected",
+      "submittedAt": "2026-12-31T04:57:42.530Z",
+      "resolvedAt": "2027-01-01T15:31:43.612Z",
+      "resolveNote": "评分清零，评价保留（"
     },
     {
       "id": "request-ecce27c3-84cd-45b4-ad4b-2bfbaa317bc6",
