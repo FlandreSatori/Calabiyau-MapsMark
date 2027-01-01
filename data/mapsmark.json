@@ -1,6 +1,20 @@
 {
   "maps": [
     {
+      "coverImage": "/assets/images/1798798307695-SCPfm3.png",
+      "previewImage": "/assets/images/1798799291691-8d6e1557-2cad-43d0-bd58-256bde0fa25e.png",
+      "code": "无",
+      "type": "PVP",
+      "name": "卡丘SCP基米实验室",
+      "author": " ",
+      "mappedAt": "",
+      "introduction": "这是一张仿旧版SCP秘密实验室的7只白给狐vs4个SCP的非对称PVP地图，由于该地图偶尔施工而且模式数值一直在改动，所以没有固定地图代码和模式代码，我只是上传到这刷一下存在并告诉你有一张这样PVP的地图。哦对了，我还要贴小广告，若对该地图感兴趣欢迎加入神秘猫窝817898887了解详情玩法，群审核比较严请如实回答入群问题。",
+      "estimatedMinutes": 40,
+      "id": "map-0aab7c2f-ee56-4256-af16-dc17581ae8c3",
+      "submittedAt": "2027-01-01T10:52:20.802Z",
+      "updatedAt": "2027-01-01T10:52:20.802Z"
+    },
+    {
       "coverImage": "/assets/images/1797648140008-FCE06A46E0D50F88E903F0142B1746A7.png",
       "previewImage": "",
       "code": "2rl1jz",
@@ -4365,6 +4379,14 @@
   ],
   "events": [
     {
+      "kind": "map-create",
+      "subjectId": "map-0aab7c2f-ee56-4256-af16-dc17581ae8c3",
+      "title": "卡丘SCP基米实验室",
+      "detail": "无",
+      "id": "event-133775ed-48a6-4bc6-94bc-2d2a8ef403f6",
+      "timestamp": "2027-01-01T10:52:20.803Z"
+    },
+    {
       "kind": "request-create",
       "subjectId": "review-415fd04c-823e-489f-9114-a8b2765f5e0a",
       "title": "AlanEwing 提交了评价删除请求：评价 匿名",
@@ -7314,7 +7336,7 @@
       "timestamp": "2026-05-31T09:42:56.101Z"
     }
   ],
-  "updatedAt": "2026-12-31T04:57:42.530Z",
+  "updatedAt": "2027-01-01T10:52:20.803Z",
   "mapTypes": [
     "PVE",
     "推塔",
