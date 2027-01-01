@@ -1085,7 +1085,8 @@
       "comment": "作者是笨蛋小南娘喵，笨蛋小猫娘喵",
       "id": "review-415fd04c-823e-489f-9114-a8b2765f5e0a",
       "submittedAt": "2026-12-30T16:26:54.704Z",
-      "updatedAt": "2026-12-30T16:26:54.704Z"
+      "updatedAt": "2027-01-01T15:33:45.805Z",
+      "deletedAt": "2027-01-01T15:33:45.805Z"
     },
     {
       "mapId": "map-b00bc389-e885-4d57-8950-c811527973f7",
@@ -4380,6 +4381,14 @@
   ],
   "events": [
     {
+      "kind": "review-delete",
+      "subjectId": "review-415fd04c-823e-489f-9114-a8b2765f5e0a",
+      "title": "删除评价 匿名",
+      "detail": "map-b00bc389-e885-4d57-8950-c811527973f7",
+      "id": "event-3105b5c6-1adb-4d35-8149-cacfd95655e7",
+      "timestamp": "2027-01-01T15:33:45.805Z"
+    },
+    {
       "kind": "request-reject",
       "subjectId": "review-415fd04c-823e-489f-9114-a8b2765f5e0a",
       "title": "拒绝了 AlanEwing 的评价删除请求",
@@ -7361,7 +7370,7 @@
       "timestamp": "2026-05-31T09:42:56.101Z"
     }
   ],
-  "updatedAt": "2027-01-01T15:31:43.612Z",
+  "updatedAt": "2027-01-01T15:33:45.805Z",
   "mapTypes": [
     "PVE",
     "推塔",
