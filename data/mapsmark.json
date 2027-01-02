@@ -1072,6 +1072,22 @@
   ],
   "reviews": [
     {
+      "mapId": "map-0aab7c2f-ee56-4256-af16-dc17581ae8c3",
+      "reviewerName": "轮椅侦探宅宅👁️",
+      "anonymous": false,
+      "ratings": {
+        "entertainment": 0,
+        "aesthetics": 0,
+        "guidance": 0,
+        "difficulty": 0,
+        "overall": 0
+      },
+      "comment": "耍我喵！",
+      "id": "review-4e42069f-0114-4cfe-8562-7a62d36d63ea",
+      "submittedAt": "2027-01-02T00:47:11.463Z",
+      "updatedAt": "2027-01-02T00:47:11.463Z"
+    },
+    {
       "mapId": "map-b00bc389-e885-4d57-8950-c811527973f7",
       "reviewerName": "匿名",
       "anonymous": true,
@@ -4381,6 +4397,14 @@
   ],
   "events": [
     {
+      "kind": "review-create",
+      "subjectId": "review-4e42069f-0114-4cfe-8562-7a62d36d63ea",
+      "title": "轮椅侦探宅宅👁️",
+      "detail": "map-0aab7c2f-ee56-4256-af16-dc17581ae8c3",
+      "id": "event-a5283fd9-bf48-4222-8e9f-9651a44f0867",
+      "timestamp": "2027-01-02T00:47:11.463Z"
+    },
+    {
       "kind": "review-delete",
       "subjectId": "review-415fd04c-823e-489f-9114-a8b2765f5e0a",
       "title": "删除评价 匿名",
@@ -7370,7 +7394,7 @@
       "timestamp": "2026-05-31T09:42:56.101Z"
     }
   ],
-  "updatedAt": "2027-01-01T15:33:45.805Z",
+  "updatedAt": "2027-01-02T00:47:11.463Z",
   "mapTypes": [
     "PVE",
     "推塔",
